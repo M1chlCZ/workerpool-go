@@ -1,0 +1,6 @@
+.DS_Store
+.idea/
+*.test
+*.out
+coverage.txt
+/workerpool-demo
