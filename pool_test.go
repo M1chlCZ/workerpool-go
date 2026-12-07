@@ -15,7 +15,7 @@ import (
 	"testing"
 	"time"
 
-	workerpool "github.com/M1chlCZ/workerpool-example"
+	"github.com/M1chlCZ/workerpool-go"
 	"go.uber.org/goleak"
 )
 

@@ -1,4 +1,4 @@
-module github.com/M1chlCZ/workerpool-example
+module github.com/M1chlCZ/workerpool-go
 
 go 1.25.0
 

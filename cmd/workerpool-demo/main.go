@@ -17,7 +17,7 @@ import (
 	"syscall"
 	"time"
 
-	workerpool "github.com/M1chlCZ/workerpool-example"
+	"github.com/M1chlCZ/workerpool-go"
 )
 
 func main() {

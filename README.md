@@ -1,4 +1,4 @@
-# workerpool-example
+# workerpool-go
 
 A standalone Go reference implementation of a bounded worker pool. It shows the
 parts that a bare `go func()` skips:
@@ -23,7 +23,7 @@ import (
 	"log"
 	"sync/atomic"
 
-	workerpool "github.com/M1chlCZ/workerpool-example"
+	"github.com/M1chlCZ/workerpool-go"
 )
 
 func main() {
